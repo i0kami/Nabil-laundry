@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Bayar - FreshWash</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-water me-2"></i>FreshWash</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="bayar.html">Bayar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="card shadow border-0 p-4">
+                        <h3 class="fw-bold mb-4 text-center text-primary">Kalkulator Harga</h3>
+                        <div class="mb-3">
+                            <label for="paket" class="form-label fw-bold">Pilih Layanan</label>
+                            <select class="form-select" id="paket">
+                                <option value="reguler">Cuci Lipat Reguler (Rp 6.000/kg)</option>
+                                <option value="ekspres">Cuci Lipat Ekspres (Rp 10.000/kg)</option>
+                                <option value="setrika">Setrika Saja (Rp 4.000/kg)</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label for="berat" class="form-label fw-bold">Estimasi Berat (Kg)</label>
+                            <input type="number" class="form-control" id="berat" placeholder="Contoh: 3" min="0.5" step="0.1">
+                        </div>
+                        <button type="button" id="btn-hitung" class="btn btn-primary w-100 fw-bold">Hitung Sekarang</button>
+                        <div id="hasil-hitung" class="mt-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 FreshWash Laundry. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="code.js"></script>
+</body>
+</html>
